@@ -10,7 +10,9 @@ Nesta página colocaremos conteúdos para aprendizado do que é um bando de dado
 ## Iniciante
 
 * [Code academy](https://www.codecademy.com/learn/learn-sql)
+* [Code School](https://www.codeschool.com/courses/try-sql)
 * [Solo learn](https://www.sololearn.com/Course/SQL/)
 
 ## Intermediário
 * [Code academy](https://www.codecademy.com/learn/sql-table-transformation)
+* [Code School](https://www.codeschool.com/courses/the-sequel-to-sql)
